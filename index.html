@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <title>FitnessApp - Your Personal Fitness Companion</title>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">FitnessApp</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#plans">Plans</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="day.html">Daily Workout</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <h1>Transform Your Body, Transform Your Life</h1>
+        <p>Achieve your fitness goals with personalized plans and expert guidance.</p>
+        <a href="day.html" class="btn">Start Your Journey Today</a>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <h2>Why Choose FitnessApp?</h2>
+        <div class="features-container">
+            <div class="feature">
+                <i class="fa fa-line-chart"></i>
+                <h3>Track Progress</h3>
+                <p>Monitor your workouts, nutrition, and body measurements with our intuitive dashboard.</p>
+            </div>
+            <div class="feature">
+                <i class="fa fa-calendar-check-o"></i>
+                <h3>Custom Plans</h3>
+                <p>Personalized workout and nutrition plans tailored to your specific goals.</p>
+            </div>
+            <div class="feature">
+                <i class="fa fa-users"></i>
+                <h3>Community</h3>
+                <p>Join thousands of motivated individuals in our supportive fitness community.</p>
+            </div>
+            <div class="feature">
+                <i class="fa fa-mobile"></i>
+                <h3>Mobile Friendly</h3>
+                <p>Access your plan anywhere, anytime with our fully responsive design.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <h2>Success Stories</h2>
+        <div class="testimonial-container">
+            <div class="testimonial">
+                <img src="images/girl.jpg" alt="User 1">
+                <p>"FitnessApp helped me lose 25lbs in 3 months! The workouts are challenging but achievable."</p>
+                <span>- Sarah J.</span>
+            </div>
+            <div class="testimonial">
+                <img src="images/girl2.jpg" alt="User 2">
+                <p>"I've gained 15lbs of muscle using the bulking program. The meal plans are a game-changer!"</p>
+                <span>- Mike T.</span>
+            </div>
+            <div class="testimonial">
+                <img src="images/girl3.webp" alt="User 3">
+                <p>"As a beginner, I was intimidated but the app made everything so simple and effective."</p>
+                <span>- Priya K.</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fitness Plans Section -->
+    <section id="plans" class="plans">
+        <h2>Choose Your Fitness Goal</h2>
+        <div class="plan-container">
+            <div class="card" onclick="location.href='muscle.html'">
+                <div class="icon">💪</div>
+                <h3>Muscle Building</h3>
+                <p>Get bigger and increase muscle mass effectively while keeping fat low.</p>
+                <button class="plan-btn">View Plan</button>
+            </div>
+
+            <div class="card" onclick="location.href='weight.html'">
+                <div class="icon">⚖️</div>
+                <h3>Weight Loss</h3>
+                <p>Speed up your metabolism with workouts and healthy eating.</p>
+                <button class="plan-btn">View Plan</button>
+            </div>
+
+            <div class="card" onclick="location.href='sculpted.html'">
+                <div class="icon">🏋️</div>
+                <h3>Sculpted Body</h3>
+                <p>Get ripped, lose fat, and tone muscles for that perfect beach body.</p>
+                <button class="plan-btn">View Plan</button>
+            </div>
+
+            <div class="card" onclick="location.href='abs.html'">
+                <div class="icon">🧱</div>
+                <h3>6 Pack Abs</h3>
+                <p>Focus on <10% body fat to reveal defined abs and obliques.</p>
+                <button class="plan-btn">View Plan</button>
+            </div>
+
+            <div class="card" onclick="location.href='glutes.html'">
+                <div class="icon">🍑</div>
+                <h3>Growing Glutes</h3>
+                <p>Build beautiful glutes without growing large legs.</p>
+                <button class="plan-btn">View Plan</button>
+            </div>
+
+            <div class="card" onclick="location.href='back.html'">
+                <div class="icon">💪</div>
+                <h3>Wide Back</h3>
+                <p>Back muscles are hard to grow—focus on form and diet.</p>
+                <button class="plan-btn">View Plan</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <h2>Get Fitness Tips Delivered to Your Inbox</h2>
+        <form id="newsletter-form">
+            <input type="email" placeholder="Enter your email" required>
+            <button type="submit" class="btn">Subscribe</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About Us</h3>
+                <p>FitnessApp is dedicated to helping people achieve their fitness goals through science-backed training and nutrition programs.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#plans">Plans</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Us</h3>
+                <p>Email: info@fitnessapp.com</p>
+                <p>Phone: (555) 123-4567</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fa fa-facebook"></i></a>
+                    <a href="#"><i class="fa fa-twitter"></i></a>
+                    <a href="#"><i class="fa fa-instagram"></i></a>
+                    <a href="#"><i class="fa fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 FitnessApp. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

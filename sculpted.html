@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <title>Sculpted Body | FitnessApp</title>
+    <style>
+        /* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* Container */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 0;
+}
+
+/* Navigation Bar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ff6b6b;
+    padding: 15px 30px;
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.navbar .logo {
+    font-size: 1.8em;
+    font-weight: bold;
+    color: white;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links li {
+    list-style: none;
+}
+
+.nav-links a {
+    color: white;
+    font-size: 1em;
+    font-weight: 600;
+    padding: 10px 15px;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+.nav-links a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Hamburger */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    gap: 5px;
+}
+
+.hamburger span {
+    width: 25px;
+    height: 3px;
+    background: white;
+    border-radius: 5px;
+}
+
+/* Header Section */
+.plan-header {
+    background: url('../images/sculpted-banner.jpg') no-repeat center center/cover;
+    color: #cd5353;
+    text-align: center;
+    padding: 80px 0;
+}
+
+.plan-header h1 {
+    font-size: 3em;
+    margin-bottom: 10px;
+}
+
+.plan-header p {
+    font-size: 1.2em;
+}
+
+/* Program Overview */
+.program-overview h2,
+.training-approach h2,
+.workout-split h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    color: #111;
+}
+
+.overview-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    text-align: center;
+}
+
+.overview-card {
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.overview-card i {
+    font-size: 2.5em;
+    color: #00b894;
+    margin-bottom: 10px;
+}
+
+/* Training Strategy */
+.approach-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+
+.approach-card {
+    flex: 1 1 280px;
+    background: #fff;
+    padding: 25px;
+    border-left: 5px solid #00b894;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.approach-card h3 {
+    margin-bottom: 10px;
+    color: #00b894;
+}
+
+/* Workout Split */
+.split-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.split-day {
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.split-day h3 {
+    margin-bottom: 15px;
+    color: #2d3436;
+}
+
+.split-day ul {
+    list-style: disc;
+    padding-left: 20px;
+    line-height: 1.6;
+}
+
+.split-day p {
+    margin-top: 10px;
+    font-style: italic;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        background: #111;
+        position: absolute;
+        top: 60px;
+        right: 20px;
+        padding: 10px;
+        border-radius: 8px;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .hamburger {
+        display: flex;
+    }
+}
+
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">FitnessApp</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#plans">Plans</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="day.html">Daily Workout</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Sculpted Body Header -->
+    <section class="plan-header sculpted-header">
+        <div class="container">
+            <h1>Sculpted Body Program</h1>
+            <p>Get ripped, lose fat, and tone muscles for that perfect beach body</p>
+        </div>
+    </section>
+
+    <!-- Program Overview -->
+    <section class="program-overview">
+        <div class="container">
+            <h2>Program Overview</h2>
+            <div class="overview-grid">
+                <div class="overview-card">
+                    <i class="fa fa-calendar"></i>
+                    <h3>Duration</h3>
+                    <p>8-12 weeks</p>
+                </div>
+                <div class="overview-card">
+                    <i class="fa fa-clock-o"></i>
+                    <h3>Workouts per Week</h3>
+                    <p>5-6 days</p>
+                </div>
+                <div class="overview-card">
+                    <i class="fa fa-fire"></i>
+                    <h3>Body Fat Target</h3>
+                    <p>Men: 10-12% | Women: 16-19%</p>
+                </div>
+                <div class="overview-card">
+                    <i class="fa fa-cutlery"></i>
+                    <h3>Nutrition</h3>
+                    <p>Lean muscle preservation</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Training Approach -->
+    <section class="training-approach">
+        <div class="container">
+            <h2>Training Strategy</h2>
+            <div class="approach-container">
+                <div class="approach-card toning-card">
+                    <h3>Muscle Toning</h3>
+                    <p>Higher rep ranges (12-15) with moderate weights to create long, lean muscle appearance.</p>
+                </div>
+                <div class="approach-card definition-card">
+                    <h3>Definition Work</h3>
+                    <p>Isolation exercises with controlled movements to enhance muscle separation and detail.</p>
+                </div>
+                <div class="approach-card balance-card">
+                    <h3>Balanced Development</h3>
+                    <p>Equal focus on all muscle groups for symmetrical, proportionate physique.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Workout Split -->
+    <section class="workout-split">
+        <div class="container">
+            <h2>Weekly Workout Split</h2>
+            <div class="split-container">
+                <div class="split-day">
+                    <h3>Day 1: Upper Body Push</h3>
+                    <ul>
+                        <li>Incline Dumbbell Press - 3x12-15</li>
+                        <li>Shoulder Press - 3x12-15</li>
+                        <li>Chest Flyes - 3x15</li>
+                        <li>Lateral Raises - 3x15</li>
+                        <li>Tricep Rope Pushdown - 3x15</li>
+                    </ul>
+                </div>
+                <div class="split-day">
+                    <h3>Day 2: Lower Body</h3>
+                    <ul>
+                        <li>Bodyweight Squats - 3x20</li>
+                        <li>Romanian Deadlifts - 3x12-15</li>
+                        <li>Bulgarian Split Squats - 3x12/side</li>
+                        <li>Glute Bridges - 3x15</li>
+                        <li>Calf Raises - 3x20</li>
+                    </ul>
+                </div>
+                <div class="split-day">
+                    <h3>Day 3: Active Recovery</h3>
+                    <ul>
+                        <li>Light Jog or Brisk Walk - 30 minutes</li>
+                        <li>Foam Rolling</li>
+                        <li>Stretching or Yoga</li>
+                    </ul>
+                </div>
+                <div class="split-day">
+                    <h3>Day 4: Upper Body Pull</h3>
+                    <ul>
+                        <li>Pull-ups or Lat Pulldown - 3x12</li>
+                        <li>Barbell Rows - 3x12</li>
+                        <li>Face Pulls - 3x15</li>
+                        <li>Bicep Curls - 3x15</li>
+                        <li>Hammer Curls - 3x15</li>
+                    </ul>
+                </div>
+                <div class="split-day">
+                    <h3>Day 5: Core & Conditioning</h3>
+                    <ul>
+                        <li>Planks - 3x60 sec</li>
+                        <li>Bicycle Crunches - 3x20</li>
+                        <li>Mountain Climbers - 3x30 sec</li>
+                        <li>Jump Rope or HIIT - 15 min</li>
+                    </ul>
+                </div>
+                <div class="split-day">
+                    <h3>Day 6: Full Body</h3>
+                    <ul>
+                        <li>Deadlifts - 3x12</li>
+                        <li>Push-ups - 3x15</li>
+                        <li>Kettlebell Swings - 3x20</li>
+                        <li>Burpees - 3x10</li>
+                        <li>Squat to Press - 3x15</li>
+                    </ul>
+                </div>
+                <div class="split-day">
+                    <h3>Day 7: Rest</h3>
+                    <p>Complete rest or light stretching to allow muscle recovery.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+        <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About Us</h3>
+                <p>FitnessApp is dedicated to helping people achieve their fitness goals through science-backed training and nutrition programs.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#features">Features</a></li>
+                    <li><a href="index.html#plans">Plans</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Us</h3>
+                <p>Email: info@fitnessapp.com</p>
+                <p>Phone: (555) 123-4567</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fa fa-facebook"></i></a>
+                    <a href="#"><i class="fa fa-twitter"></i></a>
+                    <a href="#"><i class="fa fa-instagram"></i></a>
+                    <a href="#"><i class="fa fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 FitnessApp. All rights reserved.</p>
+        </div>
+    </footer>
+<script>
+    const hamburger = document.querySelector('.hamburger');
+    const navLinks = document.querySelector('.nav-links');
+
+    hamburger.addEventListener('click', () => {
+        navLinks.classList.toggle('active');
+    });
+</script>
+
+</body>
+</html>

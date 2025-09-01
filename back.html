@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Back Body Workout | FitnessApp</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.hamburger {
+    display: none;
+}
+
+/* Banner */
+.page-banner {
+    background: url('../images/back-workout.jpg') no-repeat center center/cover;
+    color: #e16060;
+    text-align: center;
+    padding: 80px 0;
+}
+
+.page-banner h1 {
+    font-size: 3em;
+}
+
+.page-banner p {
+    font-size: 1.2em;
+    margin-top: 10px;
+}
+
+/* Section General */
+.section {
+    padding: 60px 0;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Workout Grid */
+.plan-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.day-card {
+    background: #fff;
+    border-left: 5px solid #bc614f;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.day-card h3 {
+    color: #bc614f;
+    margin-bottom: 15px;
+}
+
+.day-card ul {
+    padding-left: 20px;
+    list-style: disc;
+}
+
+/* Tips & Nutrition */
+.tips ul {
+    list-style: circle;
+    padding-left: 30px;
+}
+
+.nutrition p {
+    font-size: 1.1em;
+    background: #fff;
+    padding: 20px;
+    border-left: 5px solid #bc614f;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+    .nav-links {
+        display: none;
+    }
+
+    .hamburger {
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+        cursor: pointer;
+    }
+
+    .hamburger span {
+        width: 25px;
+        height: 3px;
+        background: white;
+        border-radius: 5px;
+    }
+}
+
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">FitnessApp</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#features">Features</a></li>
+                <li><a href="index.html#plans">Plans</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+                <li><a href="day.html">Daily Workout</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-banner">
+        <div class="container">
+            <h1>Back Body Strength Program</h1>
+            <p>Build a stronger, more powerful back for a better posture and physique</p>
+        </div>
+    </section>
+
+    <!-- Why Train Back -->
+    <section class="section why-train">
+        <div class="container">
+            <h2>Why Focus on Back Training?</h2>
+            <p>Back muscles form the foundation of upper body strength. A well-developed back improves posture, enhances pulling strength, and prevents injuries. This program focuses on all major back muscles, including the lats, traps, rhomboids, and spinal erectors.</p>
+        </div>
+    </section>
+
+    <!-- Weekly Split -->
+    <section class="section workout-plan">
+        <div class="container">
+            <h2>Weekly Back Training Plan</h2>
+            <div class="plan-grid">
+                <div class="day-card">
+                    <h3>Day 1: Width Focus</h3>
+                    <ul>
+                        <li>Wide Grip Pull-ups - 4x10</li>
+                        <li>Lat Pulldown - 4x12</li>
+                        <li>Straight Arm Pulldown - 3x15</li>
+                        <li>Seated Row - 3x12</li>
+                    </ul>
+                </div>
+                <div class="day-card">
+                    <h3>Day 3: Thickness Focus</h3>
+                    <ul>
+                        <li>Barbell Deadlift - 4x8</li>
+                        <li>T-Bar Row - 4x10</li>
+                        <li>One-arm Dumbbell Row - 3x12</li>
+                        <li>Face Pulls - 3x15</li>
+                    </ul>
+                </div>
+                <div class="day-card">
+                    <h3>Day 5: Accessory & Isolation</h3>
+                    <ul>
+                        <li>Reverse Pec Deck - 3x15</li>
+                        <li>Back Extensions - 3x20</li>
+                        <li>Cable Rope Row - 3x12</li>
+                        <li>Superman Hold - 3x30s</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tips -->
+    <section class="section tips">
+        <div class="container">
+            <h2>Training Tips</h2>
+            <ul>
+                <li>Focus on mind-muscle connection during each rep.</li>
+                <li>Warm up properly to prevent lower back strain.</li>
+                <li>Use straps for heavy sets to reduce grip fatigue.</li>
+                <li>Prioritize form over heavy weights.</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Nutrition Note -->
+    <section class="section nutrition">
+        <div class="container">
+            <h2>Nutrition for Back Growth</h2>
+            <p>Back training demands recovery support. Ensure a high-protein diet with enough carbs for energy and healthy fats for joint support. Stay hydrated and consider creatine and BCAAs for improved performance and muscle repair.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About Us</h3>
+                <p>FitnessApp is dedicated to helping people achieve their fitness goals through science-backed training and nutrition programs.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#features">Features</a></li>
+                    <li><a href="index.html#plans">Plans</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Us</h3>
+                <p>Email: info@fitnessapp.com</p>
+                <p>Phone: (555) 123-4567</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fa fa-facebook"></i></a>
+                    <a href="#"><i class="fa fa-twitter"></i></a>
+                    <a href="#"><i class="fa fa-instagram"></i></a>
+                    <a href="#"><i class="fa fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 FitnessApp. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

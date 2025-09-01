@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style1.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <title>Daily Workout | FitnessApp</title>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">FitnessApp</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#features">Features</a></li>
+                <li><a href="index.html#plans">Plans</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+                <li><a href="day.html">Daily Workout</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Workout Header -->
+    <section class="workout-header">
+        <div class="container">
+            <h1>Today's Workout</h1>
+            <p id="workout-date"></p>
+            <div class="workout-meta">
+                <span><i class="fa fa-clock-o"></i> <span id="workout-duration">45-60 mins</span></span>
+                <span><i class="fa fa-bolt"></i> <span id="workout-intensity">Intermediate</span></span>
+                <span><i class="fa fa-fire"></i> <span id="workout-calories">300-400 kcal</span></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Workout Plan -->
+    <section class="workout-plan">
+        <div class="container">
+            <div class="workout-tabs">
+                <button class="tab-btn active" data-tab="warmup">Warm-up</button>
+                <button class="tab-btn" data-tab="main">Main Workout</button>
+                <button class="tab-btn" data-tab="cooldown">Cool Down</button>
+            </div>
+            
+            <div class="tab-content active" id="warmup">
+                <h2>Warm-up (5-10 minutes)</h2>
+                <div class="exercise">
+                    <h3>1. Jumping Jacks</h3>
+                    <p>30 seconds | 2 sets</p>
+                    <div class="exercise-details">
+                        <img src="images/jumping-jacks.jpg" alt="Jumping Jacks">
+                        <div class="exercise-instructions">
+                            <h4>Instructions:</h4>
+                            <ol>
+                                <li>Stand with your feet together and arms at your sides.</li>
+                                <li>Jump while spreading your legs shoulder-width apart and raising your arms above your head.</li>
+                                <li>Jump again to return to the starting position.</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="exercise">
+                    <h3>2. Arm Circles</h3>
+                    <p>30 seconds forward, 30 seconds backward</p>
+                    <div class="exercise-details">
+                        <img src="images/arm-circles.jpg" alt="Arm Circles">
+                        <div class="exercise-instructions">
+                            <h4>Instructions:</h4>
+                            <ol>
+                                <li>Stand with your feet shoulder-width apart and extend your arms straight out to the sides.</li>
+                                <li>Make small circles with your arms, gradually increasing the size.</li>
+                                <li>After 30 seconds, reverse the direction.</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="tab-content" id="main">
+                <h2>Main Workout (30-40 minutes)</h2>
+                <div class="exercise">
+                    <h3>1. Squats</h3>
+                    <p>12 reps | 3 sets | 30 sec rest</p>
+                    <div class="exercise-details">
+                        <img src="images/squats.jpg" alt="Squats">
+                        <div class="exercise-instructions">
+                            <h4>Instructions:</h4>
+                            <ol>
+                                <li>Stand with feet shoulder-width apart, toes slightly turned out.</li>
+                                <li>Lower your body as if sitting back into a chair, keeping chest up.</li>
+                                <li>Go down until thighs are parallel to the floor, then push back up.</li>
+                            </ol>
+                            <h4>Tips:</h4>
+                            <ul>
+                                <li>Keep knees in line with toes.</li>
+                                <li>Engage your core throughout the movement.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="exercise">
+                    <h3>2. Push-ups</h3>
+                    <p>10 reps | 3 sets | 30 sec rest</p>
+                    <div class="exercise-details">
+                        <img src="images/pushups.jpg" alt="Push-ups">
+                        <div class="exercise-instructions">
+                            <h4>Instructions:</h4>
+                            <ol>
+                                <li>Start in a plank position with hands slightly wider than shoulder-width.</li>
+                                <li>Lower your body until chest nearly touches the floor.</li>
+                                <li>Push back up to the starting position.</li>
+                            </ol>
+                            <h4>Modifications:</h4>
+                            <ul>
+                                <li>Easier: Do push-ups on your knees.</li>
+                                <li>Harder: Elevate your feet on a bench.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="exercise">
+                    <h3>3. Plank</h3>
+                    <p>30-60 seconds | 3 sets</p>
+                    <div class="exercise-details">
+                        <img src="images/plank.jpg" alt="Plank">
+                        <div class="exercise-instructions">
+                            <h4>Instructions:</h4>
+                            <ol>
+                                <li>Start in a push-up position but rest on your forearms instead of your hands.</li>
+                                <li>Keep your body in a straight line from head to heels.</li>
+                                <li>Engage your core and hold the position.</li>
+                            </ol>
+                            <h4>Tips:</h4>
+                            <ul>
+                                <li>Don't let your hips sag or rise too high.</li>
+                                <li>Breathe steadily throughout the hold.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="tab-content" id="cooldown">
+                <h2>Cool Down (5-10 minutes)</h2>
+                <div class="exercise">
+                    <h3>1. Standing Quad Stretch</h3>
+                    <p>30 seconds per leg</p>
+                    <div class="exercise-details">
+                        <img src="images/StandingQuadStretch2.jpg" alt="Quad Stretch">
+                        <div class="exercise-instructions">
+                            <h4>Instructions:</h4>
+                            <ol>
+                                <li>Stand tall and hold onto a wall or chair for balance if needed.</li>
+                                <li>Bend one knee and bring your heel toward your glutes.</li>
+                                <li>Grab your ankle and gently pull it closer to your body.</li>
+                                <li>Keep your knees together and your standing leg slightly bent.</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="exercise">
+                    <h3>2. Seated Forward Fold</h3>
+                    <p>Hold for 30-60 seconds</p>
+                    <div class="exercise-details">
+                        <img src="images/forward-fold.jpg" alt="Forward Fold">
+                        <div class="exercise-instructions">
+                            <h4>Instructions:</h4>
+                            <ol>
+                                <li>Sit on the floor with legs extended straight in front of you.</li>
+                                <li>Inhale and lengthen your spine.</li>
+                                <li>Exhale and hinge at your hips to fold forward.</li>
+                                <li>Reach for your feet or shins, keeping your back straight.</li>
+                            </ol>
+                            <h4>Tips:</h4>
+                            <ul>
+                                <li>Don't round your back—focus on hinging from the hips.</li>
+                                <li>Only go as far as comfortable.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="workout-actions">
+                <button id="start-timer" class="btn">Start Workout Timer</button>
+                <button id="complete-workout" class="btn">Complete Workout</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Workout Timer Modal -->
+    <div id="timer-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Workout Timer</h2>
+            <div class="timer-display">
+                <span id="minutes">00</span>:<span id="seconds">00</span>
+            </div>
+            <div class="timer-controls">
+                <button id="start-stop">Start</button>
+                <button id="reset-timer">Reset</button>
+            </div>
+            <div class="interval-controls">
+                <h3>Interval Timer</h3>
+                <div class="interval-settings">
+                    <div>
+                        <label for="work-time">Work Time (sec):</label>
+                        <input type="number" id="work-time" value="30" min="10">
+                    </div>
+                    <div>
+                        <label for="rest-time">Rest Time (sec):</label>
+                        <input type="number" id="rest-time" value="30" min="10">
+                    </div>
+                </div>
+                <button id="start-interval">Start Interval</button>
+                <div class="interval-status">
+                    <p id="interval-mode">Ready</p>
+                    <p id="interval-count">Next interval: 1</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About Us</h3>
+                <p>FitnessApp is dedicated to helping people achieve their fitness goals through science-backed training and nutrition programs.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#features">Features</a></li>
+                    <li><a href="index.html#plans">Plans</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Us</h3>
+                <p>Email: info@fitnessapp.com</p>
+                <p>Phone: (555) 123-4567</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fa fa-facebook"></i></a>
+                    <a href="#"><i class="fa fa-twitter"></i></a>
+                    <a href="#"><i class="fa fa-instagram"></i></a>
+                    <a href="#"><i class="fa fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 FitnessApp. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/workout-plans.js"></script>
+</body>
+</html>

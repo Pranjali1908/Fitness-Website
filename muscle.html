@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <style>
+        /* General Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    line-height: 1.6;
+    color: #333;
+    background-color: #f4f4f4;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
+
+
+
+/* Navigation Bar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ff6b6b;
+    padding: 15px 30px;
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.navbar .logo {
+    font-size: 1.8em;
+    font-weight: bold;
+    color: white;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links li {
+    list-style: none;
+}
+
+.nav-links a {
+    color: white;
+    font-size: 1em;
+    font-weight: 600;
+    padding: 10px 15px;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+.nav-links a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+.hamburger {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+}
+
+.hamburger span {
+    height: 3px;
+    width: 25px;
+    background: white;
+    margin: 4px 0;
+}
+
+/* Hero/Header Section */
+.plan-header {
+    background: linear-gradient(to right, #e04a4a, #d79b9b), url('../images/muscle.jpg') no-repeat center center/cover;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.plan-header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.plan-header p {
+    font-size: 1.2rem;
+}
+
+/* Overview Section */
+.program-overview {
+    background: white;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.overview-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.overview-card {
+    background: #fafafa;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.overview-card i {
+    font-size: 2rem;
+    margin-bottom: 10px;
+    color: #f76c6c;
+}
+
+/* Workout Split */
+.workout-split {
+    background-color: #f9f9f9;
+    padding: 50px 20px;
+}
+
+.split-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.split-day {
+    background: white;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+}
+
+.split-day h3 {
+    margin-bottom: 10px;
+    color: #333;
+}
+
+/* Nutrition Guide */
+.nutrition-guide {
+    background: white;
+    padding: 50px 20px;
+}
+
+.nutrition-tips {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.nutrition-card {
+    background: #eef7f7;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.meal-plan {
+    margin-top: 30px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.meal {
+    background: #f4f4f4;
+    padding: 15px;
+    border-radius: 6px;
+}
+
+/* Supplement Guide */
+.supplement-guide {
+    background: #f0f8ff;
+    padding: 50px 20px;
+}
+
+.supplements {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.supplement {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+/* Progression Tips */
+.progression-tips {
+    background: white;
+    padding: 50px 20px;
+}
+
+.tips {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.tip {
+    background: #e8f0fe;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* CTA */
+.start-program {
+    background-color: #ff6b6b;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.start-program .btn {
+    margin-top: 20px;
+    display: inline-block;
+    background-color: white;
+    color: #ff6b6b;
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.start-program .btn:hover {
+    background-color: #fff0f0;
+}
+
+/* Footer */
+.footer {
+    background: #222;
+    color: #ccc;
+    padding: 40px 20px 20px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.footer-section h3 {
+    color: white;
+    margin-bottom: 10px;
+}
+
+.footer-section p,
+.footer-section li {
+    font-size: 0.9rem;
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-section a {
+    color: #ccc;
+    transition: color 0.3s ease;
+}
+
+.footer-section a:hover {
+    color: white;
+}
+
+.social-icons a {
+    margin-right: 10px;
+    color: #ccc;
+    font-size: 1.2rem;
+    transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+    color: #ff6b6b;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 0.85rem;
+    color: #777;
+}
+
+    </style>
+    <title>Muscle Building | FitnessApp</title>
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">FitnessApp</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#plans">Plans</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="day.html">Daily Workout</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+
+    <!-- Muscle Building Header -->
+    <section class="plan-header muscle-header">
+        <div class="container">
+            <h1>Muscle Building Program</h1>
+            <p>Get bigger and increase muscle mass effectively while keeping fat low</p>
+        </div>
+    </section>
+
+    <!-- Program Overview -->
+    <section class="program-overview">
+        <div class="container">
+            <h2>Program Overview</h2>
+            <div class="overview-grid">
+                <div class="overview-card">
+                    <i class="fa fa-calendar"></i>
+                    <h3>Duration</h3>
+                    <p>12 weeks</p>
+                </div>
+                <div class="overview-card">
+                    <i class="fa fa-clock-o"></i>
+                    <h3>Workouts per Week</h3>
+                    <p>4-5 days</p>
+                </div>
+                <div class="overview-card">
+                    <i class="fa fa-fire"></i>
+                    <h3>Intensity</h3>
+                    <p>High</p>
+                </div>
+                <div class="overview-card">
+                    <i class="fa fa-cutlery"></i>
+                    <h3>Nutrition</h3>
+                    <p>Caloric Surplus</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Workout Split -->
+    <section class="workout-split">
+        <div class="container">
+            <h2>Weekly Workout Split</h2>
+            <div class="split-container">
+                <div class="split-day">
+                    <h3>Day 1: Chest & Triceps</h3>
+                    <ul>
+                        <li>Bench Press - 4 sets x 6-8 reps</li>
+                        <li>Incline Dumbbell Press - 3 sets x 8-10 reps</li>
+                        <li>Chest Flyes - 3 sets x 10-12 reps</li>
+                        <li>Tricep Dips - 3 sets x 8-10 reps</li>
+                        <li>Overhead Tricep Extension - 3 sets x 10-12 reps</li>
+                    </ul>
+                </div>
+                <div class="split-day">
+                    <h3>Day 2: Back & Biceps</h3>
+                    <ul>
+                        <li>Pull-ups - 4 sets x 6-8 reps</li>
+                        <li>Bent-over Rows - 3 sets x 8-10 reps</li>
+                        <li>Lat Pulldown - 3 sets x 10-12 reps</li>
+                        <li>Barbell Curls - 3 sets x 8-10 reps</li>
+                        <li>Hammer Curls - 3 sets x 10-12 reps</li>
+                    </ul>
+                </div>
+                <div class="split-day">
+                    <h3>Day 3: Legs</h3>
+                    <ul>
+                        <li>Squats - 4 sets x 6-8 reps</li>
+                        <li>Romanian Deadlifts - 3 sets x 8-10 reps</li>
+                        <li>Leg Press - 3 sets x 10-12 reps</li>
+                        <li>Leg Curls - 3 sets x 10-12 reps</li>
+                        <li>Calf Raises - 4 sets x 12-15 reps</li>
+                    </ul>
+                </div>
+                <div class="split-day">
+                    <h3>Day 4: Shoulders & Abs</h3>
+                    <ul>
+                        <li>Overhead Press - 4 sets x 6-8 reps</li>
+                        <li>Lateral Raises - 3 sets x 10-12 reps</li>
+                        <li>Front Raises - 3 sets x 10-12 reps</li>
+                        <li>Hanging Leg Raises - 3 sets x 10-12 reps</li>
+                        <li>Cable Woodchoppers - 3 sets x 12 reps/side</li>
+                    </ul>
+                </div>
+                <div class="split-day">
+                    <h3>Day 5: Optional (Weak Points)</h3>
+                    <p>Focus on your lagging muscle groups or repeat a workout from earlier in the week.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nutrition Guide -->
+    <section class="nutrition-guide">
+        <div class="container">
+            <h2>Nutrition Plan</h2>
+            <div class="nutrition-tips">
+                <div class="nutrition-card">
+                    <h3>Caloric Surplus</h3>
+                    <p>Consume 300-500 calories above maintenance to support muscle growth.</p>
+                </div>
+                <div class="nutrition-card">
+                    <h3>Protein Intake</h3>
+                    <p>1.6-2.2g of protein per kg of body weight daily for muscle repair.</p>
+                </div>
+                <div class="nutrition-card">
+                    <h3>Meal Timing</h3>
+                    <p>Eat every 3-4 hours to maintain a positive nitrogen balance.</p>
+                </div>
+                <div class="nutrition-card">
+                    <h3>Post-Workout</h3>
+                    <p>Consume protein and carbs within 30 minutes after training.</p>
+                </div>
+            </div>
+            
+            <h3>Sample Meal Plan</h3>
+            <div class="meal-plan">
+                <div class="meal">
+                    <h4>Breakfast</h4>
+                    <p>4 eggs, 2 slices whole grain toast, 1 avocado, 1 cup Greek yogurt</p>
+                </div>
+                <div class="meal">
+                    <h4>Mid-Morning Snack</h4>
+                    <p>Protein shake with banana and peanut butter</p>
+                </div>
+                <div class="meal">
+                    <h4>Lunch</h4>
+                    <p>8oz chicken breast, 1 cup brown rice, 2 cups mixed vegetables</p>
+                </div>
+                <div class="meal">
+                    <h4>Pre-Workout</h4>
+                    <p>1 scoop whey protein, 1 cup oats, 1 tbsp honey</p>
+                </div>
+                <div class="meal">
+                    <h4>Post-Workout</h4>
+                    <p>8oz salmon, 1 sweet potato, 1 cup broccoli</p>
+                </div>
+                <div class="meal">
+                    <h4>Before Bed</h4>
+                    <p>Cottage cheese with almonds and berries</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Supplement Guide -->
+    <section class="supplement-guide">
+        <div class="container">
+            <h2>Supplement Recommendations</h2>
+            <div class="supplements">
+                <div class="supplement">
+                    <h3>Whey Protein</h3>
+                    <p>Helps meet daily protein requirements, especially post-workout.</p>
+                </div>
+                <div class="supplement">
+                    <h3>Creatine Monohydrate</h3>
+                    <p>5g daily to increase strength and muscle volume.</p>
+                </div>
+                <div class="supplement">
+                    <h3>Omega-3 Fish Oil</h3>
+                    <p>Reduces inflammation and supports joint health.</p>
+                </div>
+                <div class="supplement">
+                    <h3>Multivitamin</h3>
+                    <p>Ensures you're not deficient in any micronutrients.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Progression Tips -->
+    <section class="progression-tips">
+        <div class="container">
+            <h2>Progression Strategy</h2>
+            <div class="tips">
+                <div class="tip">
+                    <h3>Progressive Overload</h3>
+                    <p>Increase weight or reps each week to continually challenge muscles.</p>
+                </div>
+                <div class="tip">
+                    <h3>Track Workouts</h3>
+                    <p>Keep a log of weights, sets, and reps to monitor progress.</p>
+                </div>
+                <div class="tip">
+                    <h3>Deload Weeks</h3>
+                    <p>Every 4-6 weeks, reduce volume by 50% to allow recovery.</p>
+                </div>
+                <div class="tip">
+                    <h3>Form First</h3>
+                    <p>Maintain perfect form before increasing weight to prevent injury.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Start Program CTA -->
+    <section class="start-program">
+        <div class="container">
+            <h2>Ready to Build Serious Muscle?</h2>
+            <p>Commit to this 12-week program and track your progress with our app.</p>
+            <a href="day.html" class="btn">Start Muscle Building Program</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About Us</h3>
+                <p>FitnessApp is dedicated to helping people achieve their fitness goals through science-backed training and nutrition programs.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#features">Features</a></li>
+                    <li><a href="index.html#plans">Plans</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Us</h3>
+                <p>Email: info@fitnessapp.com</p>
+                <p>Phone: (555) 123-4567</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fa fa-facebook"></i></a>
+                    <a href="#"><i class="fa fa-twitter"></i></a>
+                    <a href="#"><i class="fa fa-instagram"></i></a>
+                    <a href="#"><i class="fa fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 FitnessApp. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
